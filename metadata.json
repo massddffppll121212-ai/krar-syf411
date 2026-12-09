@@ -1,0 +1,6 @@
+{
+  "name": "مناهج اليمن – التعليم الأساسي",
+  "description": "تطبيق تعليمي عربي خفيف لطلبة المرحلة الأساسية في اليمن (الصفوف ١ إلى ٦) مع حفظ الصف وتقدم القراءة محلياً وبنية مهيأة للعمل دون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

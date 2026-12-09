@@ -1,0 +1,1981 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "staging-v1.0",
+  "noticeAr": "منطقة تجريبية — جميع العناوين والبيانات الحالية هيكلية مبدئية قيد المراجعة والاعتماد، ولم يتم إدراج نصوص الكتب المدرسية الرسمية بعد.",
+  "grades": [
+    {
+      "stableId": "ye_basic_grade_1",
+      "gradeNumber": 1,
+      "titleAr": "الصف الأول الأساسي",
+      "shortLabelAr": "الأول",
+      "stageNoteAr": "بداية القراءة والكتابة والحساب",
+      "books": [
+        {
+          "stableId": "ye_g1_quran_v1",
+          "subjectCode": "quran",
+          "titleAr": "القرآن الكريم",
+          "semesterAr": "فهرس مبدئي — الفصلان الأول والثاني",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب القرآن الكريم — الصف الأول الأساسي (قيد الربط بالنسخة المعتمدة)",
+            "bookEdition": "مسودة فهرسة v1 — بانتظار توثيق سنة الطبعة الرسمية",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "مساحة محفوظة للنص القرآني بالرسم العثماني المعتمد دون أي تعديل فور إدخال المصدر الرسمي ومراجعته.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g1_quran_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب القرآن الكريم — الصف الأول الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص — (بانتظار المطابقة)",
+                "originalSourceText": "لم يُدرج النص المصدري الرسمي لهذه الوحدة بعد.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g1_quran_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: نموذج هيكلي لدرس تلاوة",
+                  "summaryAr": "موضع تجريبي مخصص لعرض السورة المقررة فور اعتماد المصدر المطبوع.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب القرآن الكريم — الصف الأول الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص — (قيد التوثيق)",
+                    "originalSourceText": "النص المصدري غير مدرج في النسخة التجريبية؛ لن يتم توليد أو تحريف أي آيات أو تمارين.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "بطاقة الدرس التجريبية",
+                      "bodyAr": "هذه الصفحة جزء من المنطقة التجريبية لتطبيق مناهج اليمن.\n\nتم تصميم هذه الشاشة لاختبار القراءة المريحة للأطفال وحفظ التقدم محلياً دون إنترنت، إلى أن يتم استيراد الصفحة المطبوعة الرسمية للقرآن الكريم كما هي دون أي تعديل.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    },
+                    {
+                      "pageIndex": 1,
+                      "headingAr": "حماية النص والتلاوة",
+                      "bodyAr": "لا يولّد التطبيق أي صوت آلي للتلاوة أو القراءة.\n\nيظل الصوت معطلاً بالكامل حتى تتوفر عينة صوتية بشرية طبيعية ومعتمدة من مختصين.",
+                      "printedPageRef": "تجريبي — ص ٢"
+                    }
+                  ]
+                },
+                {
+                  "stableId": "ye_g1_quran_u1_l2",
+                  "lessonNumber": 2,
+                  "titleAr": "الدرس الثاني: موضع هيكلي للمراجعة",
+                  "summaryAr": "موضع تجريبي لحفظ تقدم الطالب بين الدروس.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب القرآن الكريم — الصف الأول الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص — (قيد التوثيق)",
+                    "originalSourceText": "بانتظار إدراج النص المصدري المعتمد.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي قيد الاعتماد",
+                      "bodyAr": "هنا يظهر محتوى الدرس الثاني فور مراجعة النسخة الورقية الرسمية وربط رقم الصفحة المطبوعة بالمعرف الثابت لهذا الدرس.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "stableId": "ye_g1_quran_u2",
+              "unitNumber": 2,
+              "titleAr": "الوحدة الثانية (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب القرآن الكريم — الصف الأول الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص — (قيد التوثيق)",
+                "originalSourceText": "بانتظار إدراج النص المصدري المعتمد.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g1_quran_u2_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع هيكلي في الوحدة الثانية",
+                  "summaryAr": "موضع تجريبي بانتظار اعتماد النص الرسمي.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب القرآن الكريم — الصف الأول الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص — (قيد التوثيق)",
+                    "originalSourceText": "بانتظار إدراج النص المصدري المعتمد.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي للوحدة الثانية",
+                      "bodyAr": "هذا الموضع يثبت البنية المستقلة للمعلفات الثابتة بحيث يمكن تحديث المحتوى لاحقاً دون كسر روابط التقدم المحفوظة لدى الطالب.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g1_islamic_v1",
+          "subjectCode": "islamic",
+          "titleAr": "التربية الإسلامية",
+          "semesterAr": "فهرس مبدئي — الفصلان الأول والثاني",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب التربية الإسلامية — الصف الأول الأساسي",
+            "bookEdition": "مسودة فهرسة v1 — بانتظار توثيق الطبعة",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار إدخال النصوص المعتمدة دون تعديل.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g1_islamic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب التربية الإسلامية — الصف الأول الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار إدخال المصدر الأصلي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g1_islamic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: هيكل تجريبي — مبادئ إسلامية",
+                  "summaryAr": "موضع تجريبي محفوظ بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب التربية الإسلامية — الصف الأول الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار إدراج النص الأصلي كما ورد في الكتاب المدرسي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "محتوى تجريبي قيد المراجعة",
+                      "bodyAr": "لم تُكتب نصوص أو أنشطة منسوبة للكتاب الرسمي في هذه النسخة الأولية. سيعرض هذا الموضع النص الرسمي المراجع فور إضافته لملفات المنهج.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g1_arabic_v1",
+          "subjectCode": "arabic",
+          "titleAr": "اللغة العربية",
+          "semesterAr": "فهرس مبدئي — الجزء الأول والثاني",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب لغتي العربية — الصف الأول الأساسي",
+            "bookEdition": "مسودة فهرسة v1 — بانتظار توثيق الطبعة",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار إدراج نصوص الحروف والكلمات من النسخة المعتمدة دون تعديل.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g1_arabic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى: التهيئة والقراءة (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب لغتي العربية — الصف الأول الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار إدراج المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g1_arabic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: هيكل قارئ اللغة العربية",
+                  "summaryAr": "موضع تجريبي لاختبار وضوح الخط العربي وتغيير حجمه.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب لغتي العربية — الصف الأول الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص — (بانتظار المطابقة)",
+                    "originalSourceText": "مساحة محفوظة للنص الأصلي للدرس الأول في كتاب اللغة العربية للصف الأول الأساسي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "تجربة القراءة المريحة للأطفال",
+                      "bodyAr": "جرّب أزرار تكبير الخط وتصغيره في الأعلى لملاحظة وضوح الحروف العربية وتباعد الأسطر.\n\nهذا النص تعريفي داخل المنطقة التجريبية وليس نصاً من الكتاب المدرسي الرسمي.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    },
+                    {
+                      "pageIndex": 1,
+                      "headingAr": "حفظ موضع القراءة تلقائياً",
+                      "bodyAr": "عند تنقلك إلى هذه الصفحة، يحفظ التطبيق رقم الصفحة الحالية لهذا الدرس محلياً في قاعدة البيانات.\n\nإذا خرجت ثم عدت لاحقاً، ستعود إلى نفس الموضع مباشرة.",
+                      "printedPageRef": "تجريبي — ص ٢"
+                    }
+                  ]
+                },
+                {
+                  "stableId": "ye_g1_arabic_u1_l2",
+                  "lessonNumber": 2,
+                  "titleAr": "الدرس الثاني: موضع حروف وتمارين (قيد الإدخال)",
+                  "summaryAr": "موضع محجوز لصفحات الحروف والتدريبات بعد اعتمادها.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب لغتي العربية — الصف الأول الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "لا توجد تمارين مخترعة؛ بانتظار إدراج التمارين الرسمية كما هي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "منطقة محجوزة للمحتوى المعتمد",
+                      "bodyAr": "تظهر هنا تدريبات الدرس الثاني بعد إدخالها حرفياً من المصدر الرسمي وتوثيق رقم صفحتها المطبوعة.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g1_math_v1",
+          "subjectCode": "math",
+          "titleAr": "الرياضيات",
+          "semesterAr": "فهرس مبدئي — الفصلان الأول والثاني",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الرياضيات — الصف الأول الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار إدراج أمثلة وتمارين الأعداد من النسخة المعتمدة.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g1_math_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى: الأعداد والعد (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الرياضيات — الصف الأول الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار إدخال المصدر الأصلي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g1_math_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي للأعداد",
+                  "summaryAr": "بانتظار ربط الأمثلة والرسوم المطبوعة المعتمدة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الرياضيات — الصف الأول الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "لم تُضف مسائل أو إجابات غير مراجعة؛ المساحة مهيأة لاستقبال المحتوى الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "هيكل درس الرياضيات التجريبي",
+                      "bodyAr": "سيتم عرض الأنشطة والأمثلة المصورة للصف الأول فور إتمام مرحلة مسح وتدقيق الصفحات المطبوعة الرسمية.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g1_science_v1",
+          "subjectCode": "science",
+          "titleAr": "العلوم والتربية الحياتية",
+          "semesterAr": "فهرس مبدئي — الفصلان الأول والثاني",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب العلوم — الصف الأول الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار إدراج المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g1_science_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب العلوم — الصف الأول الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار إدراج المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g1_science_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي — استكشاف البيئة",
+                  "summaryAr": "موضع هيكلي بانتظار اعتماد الدروس المطبوعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب العلوم — الصف الأول الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "لا يوجد محتوى مصدري مضاف بعد.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي قيد المراجعة",
+                      "bodyAr": "تم فصل بيانات المنهج في ملف خارجي مستقل بمعرفات ثابتة لتحديث الدروس بسلاسة عند اعتماد الطبعة الرسمية.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stableId": "ye_basic_grade_2",
+      "gradeNumber": 2,
+      "titleAr": "الصف الثاني الأساسي",
+      "shortLabelAr": "الثاني",
+      "stageNoteAr": "تعزيز القراءة والعمليات الحسابية",
+      "books": [
+        {
+          "stableId": "ye_g2_quran_v1",
+          "subjectCode": "quran",
+          "titleAr": "القرآن الكريم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب القرآن الكريم — الصف الثاني الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار إدراج المصدر الرسمي دون تعديل.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g2_quran_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب القرآن الكريم — الصف الثاني الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g2_quran_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي للتلاوة",
+                  "summaryAr": "موضع مبدئي بانتظار اعتماد النص.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب القرآن الكريم — الصف الثاني الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار إدراج النص المعتمد.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي — الصف الثاني",
+                      "bodyAr": "المحتوى الرسمي غير مدرج بعد. هذه البنية مهيأة لحفظ الصف وتقدم القراءة محلياً.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g2_islamic_v1",
+          "subjectCode": "islamic",
+          "titleAr": "التربية الإسلامية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب التربية الإسلامية — الصف الثاني الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g2_islamic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب التربية الإسلامية — الصف الثاني الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g2_islamic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "موضع هيكلي بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب التربية الإسلامية — الصف الثاني الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "محتوى تجريبي قيد الاعتماد",
+                      "bodyAr": "سيظهر الدرس المعتمد هنا مع توثيق رقم الصفحة المطبوعة ونسخة الكتاب.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g2_arabic_v1",
+          "subjectCode": "arabic",
+          "titleAr": "اللغة العربية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب لغتي العربية — الصف الثاني الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g2_arabic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب لغتي العربية — الصف الثاني الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g2_arabic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: نموذج هيكلي للقراءة",
+                  "summaryAr": "تجربة قارئ الدروس وحفظ التقدم.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب لغتي العربية — الصف الثاني الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار إدراج النص الأصلي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "نموذج بنية الدرس",
+                      "bodyAr": "يعرض هذا الموضع كيف يتنقل الطالب بين صفحات الدرس بسهولة بأزرار كبيرة ومريحة للعين.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    },
+                    {
+                      "pageIndex": 1,
+                      "headingAr": "انتهاء المعاينة التجريبية",
+                      "bodyAr": "يمكنك الضغط على «تمت قراءة الدرس» لحفظ إتمام الدرس محلياً على الجهاز.",
+                      "printedPageRef": "تجريبي — ص ٢"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g2_math_v1",
+          "subjectCode": "math",
+          "titleAr": "الرياضيات",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الرياضيات — الصف الثاني الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g2_math_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الرياضيات — الصف الثاني الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g2_math_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "موضع محجوز للعمليات الحسابية.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الرياضيات — الصف الثاني الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار إدخال أمثلة ومسائل الصف الثاني كما هي في الكتاب الرسمي.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g2_science_v1",
+          "subjectCode": "science",
+          "titleAr": "العلوم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب العلوم — الصف الثاني الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g2_science_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب العلوم — الصف الثاني الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g2_science_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "موضع مبدئي بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب العلوم — الصف الثاني الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "سيتم ربط صفحات كتاب العلوم المعتمدة عند توفرها ومراجعتها.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stableId": "ye_basic_grade_3",
+      "gradeNumber": 3,
+      "titleAr": "الصف الثالث الأساسي",
+      "shortLabelAr": "الثالث",
+      "stageNoteAr": "ترسيخ المهارات اللغوية والعددية",
+      "books": [
+        {
+          "stableId": "ye_g3_quran_v1",
+          "subjectCode": "quran",
+          "titleAr": "القرآن الكريم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب القرآن الكريم — الصف الثالث الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g3_quran_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب القرآن الكريم — الصف الثالث الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g3_quran_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "موضع هيكلي بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب القرآن الكريم — الصف الثالث الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي — الصف الثالث",
+                      "bodyAr": "مساحة تجريبية مخصصة لعرض المقرر الموثق لاحقاً دون أي تحريف.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g3_islamic_v1",
+          "subjectCode": "islamic",
+          "titleAr": "التربية الإسلامية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب التربية الإسلامية — الصف الثالث الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g3_islamic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب التربية الإسلامية — الصف الثالث الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g3_islamic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "موضع مبدئي بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب التربية الإسلامية — الصف الثالث الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار اعتماد النص الرسمي من كتاب التربية الإسلامية للصف الثالث.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g3_arabic_v1",
+          "subjectCode": "arabic",
+          "titleAr": "اللغة العربية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب اللغة العربية — الصف الثالث الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g3_arabic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب اللغة العربية — الصف الثالث الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g3_arabic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "تجربة القارئ وتوثيق المصدر.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب اللغة العربية — الصف الثالث الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار إدراج النص الأصلي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي — اللغة العربية",
+                      "bodyAr": "هنا يظهر نص القراءة الموثق للصف الثالث الأساسي بعد مراجعته واعتماده.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g3_math_v1",
+          "subjectCode": "math",
+          "titleAr": "الرياضيات",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الرياضيات — الصف الثالث الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g3_math_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الرياضيات — الصف الثالث الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g3_math_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "موضع محجوز للرياضيات.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الرياضيات — الصف الثالث الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار ربط الدروس المعتمدة من الكتاب المطبوع.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g3_science_v1",
+          "subjectCode": "science",
+          "titleAr": "العلوم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب العلوم — الصف الثالث الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g3_science_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب العلوم — الصف الثالث الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g3_science_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "موضع محجوز للعلوم.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب العلوم — الصف الثالث الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار إدراج الدروس الرسمية للعلوم للصف الثالث الأساسي.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stableId": "ye_basic_grade_4",
+      "gradeNumber": 4,
+      "titleAr": "الصف الرابع الأساسي",
+      "shortLabelAr": "الرابع",
+      "stageNoteAr": "توسع المواد الأساسية والاجتماعيات",
+      "books": [
+        {
+          "stableId": "ye_g4_quran_v1",
+          "subjectCode": "quran",
+          "titleAr": "القرآن الكريم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب القرآن الكريم — الصف الرابع الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g4_quran_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب القرآن الكريم — الصف الرابع الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g4_quran_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار اعتماد النص الرسمي.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب القرآن الكريم — الصف الرابع الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي — الصف الرابع",
+                      "bodyAr": "محتوى تجريبي مبدئي قيد المراجعة والاعتماد.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g4_islamic_v1",
+          "subjectCode": "islamic",
+          "titleAr": "التربية الإسلامية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب التربية الإسلامية — الصف الرابع الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g4_islamic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب التربية الإسلامية — الصف الرابع الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g4_islamic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب التربية الإسلامية — الصف الرابع الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار اعتماد الدروس الرسمية للصف الرابع الأساسي.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g4_arabic_v1",
+          "subjectCode": "arabic",
+          "titleAr": "اللغة العربية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب اللغة العربية — الصف الرابع الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g4_arabic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب اللغة العربية — الصف الرابع الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g4_arabic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب اللغة العربية — الصف الرابع الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "سيتم إدراج دروس اللغة العربية المعتمدة هنا دون تغيير في النص الأصلي.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g4_math_v1",
+          "subjectCode": "math",
+          "titleAr": "الرياضيات",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الرياضيات — الصف الرابع الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g4_math_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الرياضيات — الصف الرابع الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g4_math_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الرياضيات — الصف الرابع الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "موضع مخصص لدروس الرياضيات المطبوعة للصف الرابع الأساسي.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g4_science_v1",
+          "subjectCode": "science",
+          "titleAr": "العلوم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب العلوم — الصف الرابع الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g4_science_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب العلوم — الصف الرابع الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g4_science_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب العلوم — الصف الرابع الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار إدراج نصوص كتاب العلوم المعتمد.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g4_social_v1",
+          "subjectCode": "social",
+          "titleAr": "الاجتماعيات",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الاجتماعيات — الصف الرابع الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g4_social_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الاجتماعيات — الصف الرابع الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g4_social_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الاجتماعيات — الصف الرابع الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي — الاجتماعيات",
+                      "bodyAr": "بانتظار ربط محتوى التاريخ والجغرافيا والتربية الوطنية المعتمد للصف الرابع.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stableId": "ye_basic_grade_5",
+      "gradeNumber": 5,
+      "titleAr": "الصف الخامس الأساسي",
+      "shortLabelAr": "الخامس",
+      "stageNoteAr": "بناء المعارف العلمية واللغوية",
+      "books": [
+        {
+          "stableId": "ye_g5_quran_v1",
+          "subjectCode": "quran",
+          "titleAr": "القرآن الكريم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب القرآن الكريم — الصف الخامس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g5_quran_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب القرآن الكريم — الصف الخامس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g5_quran_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب القرآن الكريم — الصف الخامس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي — الصف الخامس",
+                      "bodyAr": "محتوى تجريبي قيد المراجعة والاعتماد.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g5_islamic_v1",
+          "subjectCode": "islamic",
+          "titleAr": "التربية الإسلامية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب التربية الإسلامية — الصف الخامس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g5_islamic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب التربية الإسلامية — الصف الخامس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g5_islamic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب التربية الإسلامية — الصف الخامس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار اعتماد النص الرسمي.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g5_arabic_v1",
+          "subjectCode": "arabic",
+          "titleAr": "اللغة العربية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب اللغة العربية — الصف الخامس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g5_arabic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب اللغة العربية — الصف الخامس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g5_arabic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب اللغة العربية — الصف الخامس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار إدراج الدروس الموثقة للصف الخامس.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g5_math_v1",
+          "subjectCode": "math",
+          "titleAr": "الرياضيات",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الرياضيات — الصف الخامس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g5_math_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الرياضيات — الصف الخامس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g5_math_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الرياضيات — الصف الخامس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار إدراج المسائل الرسمية من الكتاب المطبوع.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g5_science_v1",
+          "subjectCode": "science",
+          "titleAr": "العلوم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب العلوم — الصف الخامس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g5_science_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب العلوم — الصف الخامس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g5_science_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب العلوم — الصف الخامس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار ربط محتوى العلوم الموثق للصف الخامس.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g5_social_v1",
+          "subjectCode": "social",
+          "titleAr": "الاجتماعيات",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الاجتماعيات — الصف الخامس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g5_social_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الاجتماعيات — الصف الخامس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g5_social_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الاجتماعيات — الصف الخامس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار اعتماد الدروس الرسمية.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stableId": "ye_basic_grade_6",
+      "gradeNumber": 6,
+      "titleAr": "الصف السادس الأساسي",
+      "shortLabelAr": "السادس",
+      "stageNoteAr": "نهاية المرحلة الابتدائية العليا",
+      "books": [
+        {
+          "stableId": "ye_g6_quran_v1",
+          "subjectCode": "quran",
+          "titleAr": "القرآن الكريم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب القرآن الكريم — الصف السادس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g6_quran_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب القرآن الكريم — الصف السادس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g6_quran_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب القرآن الكريم — الصف السادس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي — الصف السادس",
+                      "bodyAr": "محتوى تجريبي قيد المراجعة والاعتماد.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g6_islamic_v1",
+          "subjectCode": "islamic",
+          "titleAr": "التربية الإسلامية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب التربية الإسلامية — الصف السادس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g6_islamic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب التربية الإسلامية — الصف السادس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g6_islamic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب التربية الإسلامية — الصف السادس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار اعتماد الدروس الرسمية.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g6_arabic_v1",
+          "subjectCode": "arabic",
+          "titleAr": "اللغة العربية",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب اللغة العربية — الصف السادس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g6_arabic_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب اللغة العربية — الصف السادس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g6_arabic_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب اللغة العربية — الصف السادس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار إدراج نصوص القراءة والقواعد المعتمدة للصف السادس.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g6_math_v1",
+          "subjectCode": "math",
+          "titleAr": "الرياضيات",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الرياضيات — الصف السادس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g6_math_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الرياضيات — الصف السادس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g6_math_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الرياضيات — الصف السادس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار إدراج دروس الرياضيات الموثقة للصف السادس.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g6_science_v1",
+          "subjectCode": "science",
+          "titleAr": "العلوم",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب العلوم — الصف السادس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g6_science_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب العلوم — الصف السادس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g6_science_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب العلوم — الصف السادس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار ربط الدروس المعتمدة للصف السادس.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "stableId": "ye_g6_social_v1",
+          "subjectCode": "social",
+          "titleAr": "الاجتماعيات",
+          "semesterAr": "فهرس مبدئي",
+          "verificationStatus": "STAGING_UNVERIFIED",
+          "provenance": {
+            "sourceDocument": "كتاب الاجتماعيات — الصف السادس الأساسي",
+            "bookEdition": "مسودة فهرسة v1",
+            "printedPageRef": "غير محدد بعد",
+            "originalSourceText": "بانتظار المصدر الرسمي.",
+            "isOriginalSourceUnmodified": true
+          },
+          "units": [
+            {
+              "stableId": "ye_g6_social_u1",
+              "unitNumber": 1,
+              "titleAr": "الوحدة الأولى (منطقة تجريبية)",
+              "verificationStatus": "STAGING_UNVERIFIED",
+              "provenance": {
+                "sourceDocument": "كتاب الاجتماعيات — الصف السادس الأساسي",
+                "bookEdition": "مسودة فهرسة v1",
+                "printedPageRef": "ص —",
+                "originalSourceText": "بانتظار المصدر الرسمي.",
+                "isOriginalSourceUnmodified": true
+              },
+              "lessons": [
+                {
+                  "stableId": "ye_g6_social_u1_l1",
+                  "lessonNumber": 1,
+                  "titleAr": "الدرس الأول: موضع تجريبي",
+                  "summaryAr": "بانتظار المراجعة.",
+                  "verificationStatus": "STAGING_UNVERIFIED",
+                  "audioEnabled": false,
+                  "audioHumanVerified": false,
+                  "provenance": {
+                    "sourceDocument": "كتاب الاجتماعيات — الصف السادس الأساسي",
+                    "bookEdition": "مسودة فهرسة v1",
+                    "printedPageRef": "ص —",
+                    "originalSourceText": "بانتظار المصدر الرسمي.",
+                    "isOriginalSourceUnmodified": true
+                  },
+                  "pages": [
+                    {
+                      "pageIndex": 0,
+                      "headingAr": "موضع تجريبي",
+                      "bodyAr": "بانتظار إدراج الدروس الرسمية للصف السادس.",
+                      "printedPageRef": "تجريبي — ص ١"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
